@@ -106,12 +106,6 @@ streamlit run streamlit_app.py
 * Build an API for product recommendation
 
 
-## 👤 Author
-
-**Smit Patel**
-*Data Analyst | Business Intelligence Enthusiast | M.S. Graduate in Computer Engineering*
-
-📫 **Connect:**
 
 * [LinkedIn](https://www.linkedin.com/in/smit-patel-34848a210/)
 * [Streamlit App](https://ecommerceappanalytics-snowflekproject.streamlit.app)
